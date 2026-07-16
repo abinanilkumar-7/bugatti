@@ -151,16 +151,16 @@ export default function Footer() {
             </h5>
             <ul className="space-y-2 text-xs tracking-wider text-white/70 uppercase">
               <li>
-                <a href="#" className="hover:text-bugatti-blue-glow transition-colors">Instagram</a>
+                <a href="https://www.instagram.com/abin_46_7" className="hover:text-bugatti-blue-glow transition-colors">Instagram</a>
               </li>
               <li>
-                <a href="#" className="hover:text-bugatti-blue-glow transition-colors">YouTube</a>
+                <a href="https://www.instagram.com/abin_46_7" className="hover:text-bugatti-blue-glow transition-colors">YouTube</a>
               </li>
               <li>
-                <a href="#" className="hover:text-bugatti-blue-glow transition-colors">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/abin-anilkumar-" className="hover:text-bugatti-blue-glow transition-colors">LinkedIn</a>
               </li>
               <li>
-                <a href="#" className="hover:text-bugatti-blue-glow transition-colors">Bugatti Club</a>
+                <a href="https://www.instagram.com/abin_46_7" className="hover:text-bugatti-blue-glow transition-colors">Bugatti Club</a>
               </li>
             </ul>
           </div>
